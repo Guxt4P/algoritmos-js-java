@@ -1,5 +1,5 @@
 # Exercícios de Lógica de Programação
-Repositório criado para armazenar as 14 atividades de lógica desenvolvidas em **JavaScript** e **Java**.
+Repositório criado para armazenar as atividades de lógica desenvolvidas em **JavaScript**.
 
 ## Tópicos abordados:
 * Variáveis e Operadores
